@@ -1,4 +1,3 @@
-# Changelog
 See [Roadmap](https://github.com/rarog/TranslationManagerForAndroidApps/wiki/Roadmap) for the planned changes for further releases.
 
 ### v0.3 (2017-10-18)
